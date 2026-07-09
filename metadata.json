@@ -1,0 +1,6 @@
+{
+  "name": "HealthDoor",
+  "description": "An AI-powered healthcare ecosystem. Featuring SOS emergency dispatch, online doctor consultations, home nursing, a secure medical vault, medicine tracking, health monitoring charts, and a Gemini-powered medical AI assistant.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
